@@ -34,9 +34,6 @@ Because of this elevated setting, the food forest has a highly limited upstream 
 To evaluate the TWI for the FGCU Food Forest, I downloaded a 1-meter USGS 3DEP bare-earth LiDAR Digital Elevation Model (DEM) and reprojected the raster to the EPSG:26917 UTM Zone 17N coordinate system. I created a polygon around the food forest perimeter and generated a 50-meter buffer around it to establish a comparative area with mixed land use. 
 
 Using this clipped DEM, I generated a slope map using the SAGA Slope, Aspect, Curvature tool to calculate the terrain gradients in radians.
- 
-<img src="slope_map.png" alt="Site Terrain Slope and Hillshade Map" style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
-<p style="text-align: center;"><em>Slope + hillshade map.</em></p>
 
 Next, I calculated the TWI by combining the slope derivative with a SAGA Flow Accumulation raster. I noticed the adjacent parking lot, building roof, and water body had high wetness indices due to their flat slopes. Because these surfaces are impervious and block infiltration regardless of slope, I created a spatial mask to isolate these features.
 
