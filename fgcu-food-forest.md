@@ -1,8 +1,11 @@
 ### Terrain-Based Wetness Analysis Using 1 m LiDAR: FGCU Food Forest
 Published: 11/5/2026
 
+<img src="twi_map_1.png" alt="Baseline Topographic Wetness Index Map" style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
+<p style="text-align: center;"><em>Initial Topographic Wetness Index map.</em></p>
+
 <img src="twi_map_2.png" alt="Topographic Wetness Index Masked for Impervious Surfaces" style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
-<p style="text-align: center;"><em> Final Topographic Wetness Index map FGCU Food Forest.</em></p>
+<p style="text-align: center;"><em>Topographic Wetness Index map after masking impervious surfaces.</em></p>
 
 ### Tools
 QGIS; SAGA/GRASS.
@@ -39,12 +42,6 @@ Next, I calculated the TWI by combining the slope derivative with a SAGA Flow Ac
 
 ### Methodology Note (No Sink Filling):
 Hydrological workflows often require "filling sinks" to ensure continuous flow accumulation. However, because the FGCU Food Forest is situated in flat Florida karst terrain with intentional microtopography (raised beds and paths), filling sinks flattened the DEM and erased the features I needed to analyze. Therefore, I bypassed the sink-filling step to preserve the microtopographic variations.
-
-<img src="twi_map_1.png" alt="Baseline Topographic Wetness Index Map" style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
-<p style="text-align: center;"><em>Initial Topographic Wetness Index map.</em></p>
-
-<img src="twi_map_2.png" alt="Topographic Wetness Index Masked for Impervious Surfaces" style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
-<p style="text-align: center;"><em>Topographic Wetness Index map after masking impervious surfaces.</em></p>
 
 ### Field Validation & Infrastructure Integration
 
