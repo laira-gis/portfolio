@@ -1,6 +1,9 @@
 ### Terrain-Based Wetness Analysis Using 1 m LiDAR: FGCU Food Forest
 Published: 11/5/2026
 
+<img src="twi_map_2.png" alt="Topographic Wetness Index Masked for Impervious Surfaces" style="max-width: 100%; height: auto; display: block; margin: 0 auto;">
+<p style="text-align: center;"><em> Final Topographic Wetness Index map FGCU Food Forest.</em></p>
+
 ### Tools
 QGIS; SAGA/GRASS.
 
