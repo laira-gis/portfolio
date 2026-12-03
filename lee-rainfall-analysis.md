@@ -24,7 +24,9 @@ The side-by-side comparison of the 2023–2025 average and the 2026 water year h
   
 
 ### Citations
-- Lee County Department of Natural Resources, via the Water Atlas Data Mapper (22 continuous monitoring stations)
-- Senapathi, V., Viswanathan, P. M., & Chung, S. Y. (2019). *GIS and Geostatistical Techniques for Groundwater Science*. Elsevier. 
-- Uliana, M. M. (2025). *Basic Hydrogeology: An Introduction to the Fundamentals of Groundwater Science*. The Groundwater Project. https://doi.org/10.62592/CBIQ7579
+ Lee County Department of Natural Resources, via the Water Atlas Data Mapper
+ 
+ Senapathi, V., Viswanathan, P. M., & Chung, S. Y. (2019). *GIS and Geostatistical Techniques for Groundwater Science*. Elsevier. 
+ 
+  Uliana, M. M. (2025). *Basic Hydrogeology: An Introduction to the Fundamentals of Groundwater Science*. The Groundwater Project. https://doi.org/10.62592/CBIQ7579
 
