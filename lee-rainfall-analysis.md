@@ -21,6 +21,7 @@ The side-by-side comparison of the 2023–2025 average and the 2026 water year h
 - A widespread **15% total rainfall deficit** across Lee County for the 2026 water year.
 - **Coastal sites** (e.g., Bowman's Beach, Bonita Springs) experienced a greater magnitude of change compared to inland locations.
 - The visual output provides a clear, spatially explicit tool for water resource managers and environmental scientists to assess drought impacts on local groundwater recharge and surface water systems.
+  
 
 ### Citations
 - **Rainfall Data:** Lee County Department of Natural Resources, via the Water Atlas Data Mapper (22 continuous monitoring stations)
@@ -28,5 +29,4 @@ The side-by-side comparison of the 2023–2025 average and the 2026 water year h
 - **Hydrogeology Reference:** Uliana, M. M. (2025). *Basic Hydrogeology: An Introduction to the Fundamentals of Groundwater Science*. The Groundwater Project. https://doi.org/10.62592/CBIQ7579
 - **Recharge Context:** Cook, P., & Brunner, P. (2025). *Quantification of Groundwater Recharge*. The Groundwater Project. https://doi.org/10.62592/BAUS708
 - **Spatial Analysis Framework:** Woessner, W. W., Covitt, B. A., & Gardner, W. P. (2026). *An Interactive Physical Three-Dimensional Water Table Model Teaching Tool*. The Groundwater Project. https://doi.org/10.62592/IAAQ9558 (Discusses interpolation of water table elevation data)
-- 
 
