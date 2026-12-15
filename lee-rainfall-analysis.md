@@ -11,15 +11,15 @@ QGIS
 Lee County Department of Natural Resources- Rain Gauge Data Portal
   
 ### Overview
-This project maps the spatial distribution of total rainfall across Lee County, Florida, comparing the long-term 2023–2025 water year average against the 2026 water year to quantify and visualize a severe precipitation deficit. Using spatial interpolation, the analysis reveals that the 2026 water year experienced a **15% reduction in total rainfall** compared to the prior three-year baseline, with coastal monitoring sites exhibiting a more pronounced decline than inland locations.
+This project maps the spatial distribution of total rainfall across Lee County, Florida, comparing the long-term 2023–2025 water year average against the 2026 water year to quantify and visualize a potential precipitation deficit. Using spatial interpolation, the analysis reveals that the 2026 water year experienced a **15% reduction in total rainfall** compared to the prior three-year baseline.
 
 ### Methods & Concepts
-Rainfall data from a network of county-maintained monitoring stations (including Cecil Webb, Olga Water Plant, and Bonita Springs Utilities) was processed using **spatial interpolation**—a GIS technique that estimates values at unsampled locations by calculating weighted averages from nearby known data points. Specifically, an equal-interval interpolation method was applied to generate continuous surface maps, allowing for the identification of spatial trends and deficit hotspots across the county.
+Rainfall data from a network of county-maintained monitoring stations (including Cecil Webb, Olga Water Plant, and Bonita Springs Utilities) was processed using spatial interpolation, a GIS technique that estimates values at unsampled locations by calculating weighted averages from nearby known data points. Specifically, an equal-interval interpolation method was applied to generate continuous surface maps, allowing for the identification of spatial trends and deficit hotspots across the county.
 
 ### Results
 The side-by-side comparison of the 2023–2025 average and the 2026 water year highlights the following:
 - A widespread **15% total rainfall deficit** across Lee County for the 2026 water year.
-- **Coastal sites** (e.g., Bowman's Beach, Bonita Springs) experienced a greater magnitude of change compared to inland locations.
+- Coastal sites (e.g., Bowman's Beach, Bonita Springs) experienced a greater magnitude of change compared to inland locations.
 - The visual output provides a clear, spatially explicit tool for water resource managers and environmental scientists to assess drought impacts on local groundwater recharge and surface water systems.
   
 
