@@ -5,7 +5,7 @@ Published 12/3/2026
 <p style="text-align: center;"><em> Interpolation maps with equal intervals displaying the 2026 15% total rainfall deficit compared to the 2023-2025 total rainfall average. Scale and legend parameters are equal for both maps. </em></p>
 
 ### Tools 
-QGIS
+QGIS, Microsoft Excel
   
 ### Data 
 Lee County Department of Natural Resources- Rain Gauge Data Portal
